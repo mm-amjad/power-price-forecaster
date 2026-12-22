@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "power-price-forecaster"
+version = "0.1.0"
+description = "Forecast GB electricity prices and test the forecasts by trading a simulated battery"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "tzdata",  # time zone rules, which Windows does not ship with
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/power"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

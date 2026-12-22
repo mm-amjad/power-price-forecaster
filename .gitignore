@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+
+# Downloaded data and the database: rebuilt by the download script, never committed
+data/
+*.duckdb
+*.duckdb.wal
